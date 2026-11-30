@@ -1,3 +1,5 @@
+-- This script must be activated inside ServerScriptService
+
 -- Lofi Music Playlist
 -- Plays a looping playlist on the server and shows the current song name to all players.
 
